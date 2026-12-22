@@ -1,0 +1,100 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>RELOG DEPORTIVO PARA HOMBRES | Galería - Tienda 2000</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+
+<script language="JavaScript" type="text/javascript">
+  // Lista de fotos en tu Escritorio (ahora usa tu foto images.jpeg)
+  var fotos = new Array(
+    "-1305018905380689763.jpg",
+    "-14382516611216313604.jpg",
+    "392953732-1438798662.jpg",
+
+  );
+
+  // Descripción para cada clic en las flechas
+  var descripciones = new Array(
+    "Vista 1: ",
+    "Vista 2: "
+  );
+
+  var indiceActual = 0;
+
+  function cambiarFoto(direccion) {
+    indiceActual = indiceActual + direccion;
+
+    if (indiceActual >= fotos.length) {
+      indiceActual = 0;
+    }
+    if (indiceActual < 0) {
+      indiceActual = fotos.length - 1;
+    }
+
+    document.getElementById("visorImagen").src = fotos[indiceActual];
+    document.getElementById("textoFoto").innerHTML = descripciones[indiceActual];
+    document.getElementById("contadorFoto").innerHTML = "Foto " + (indiceActual + 1) + " de " + fotos.length;
+  }
+</script>
+</head>
+
+<body bgcolor="#220033" text="#000000" link="#0000CC" vlink="#660099" topmargin="10">
+
+<table width="540" border="2" align="center" cellpadding="8" cellspacing="0" bordercolor="#FF6600" bgcolor="#FFFFFF">
+
+  <tr>
+    <td colspan="2" bgcolor="#000000" align="center">
+      <font face="Verdana, Arial, sans-serif" size="3" color="#FFFF00">
+        <b>RELOG DEPORTIVO PARA HOMBRES</b>
+      </font>
+    </td>
+  </tr>
+
+  <tr>
+    <!-- Visor con tu foto images.jpeg y flechas -->
+    <td width="55%" align="center" valign="top" bgcolor="#F5F5F5">
+      <font face="Verdana, Arial, sans-serif" size="1" color="#660099">
+        <b id="contadorFoto">Foto 1 de 2</b>
+      </font><br><br>
+
+      <img id="visorImagen" src="-1899087133-21247481.jpg" width="240" height="240" border="2" alt="Antena yagui para exteriores"><br><br>
+
+      <font face="Arial, sans-serif" size="1" color="#333333">
+        <span id="textoFoto">Vista 1: RELOGES (Foto principal)</span>
+      </font><br><br>
+
+      <table border="0" cellspacing="4" cellpadding="0">
+        <tr>
+          <td><input type="button" value="&laquo; Anterior" onclick="cambiarFoto(-1)"></td>
+          <td><input type="button" value="Siguiente &raquo;" onclick="cambiarFoto(1)"></td>
+        </tr>
+      </table>
+    </td>
+
+    <!-- Detalles y Precio en Bolívares -->
+    <td width="45%" valign="top">
+      <font face="Verdana, Arial, sans-serif" size="2" color="#660099"><b>Detalles del Producto:</b></font><br><br>
+      <font face="Arial, sans-serif" size="2">
+        <b>Producto:</b> Relog tipo Deportivo<br>
+        <b>Autonomía:</b> EXTERIORES SOL Y AGUA<br>
+        <b>DESCRIPCION:</b>  Reloges de buena calidad, resistente al agua, Con garantia de 6 meses
+        <b>Estado:</b> <font color="#008000"><b>Disponible</b></font><br>
+      </font><br>
+      <font face="Verdana, Arial, sans-serif" size="3" color="#CC0000"><b>Precio: 26.000 Bs</b></font>
+    </td>
+  </tr>
+
+  <tr>
+    <td colspan="2" align="center" bgcolor="#FFCC00">
+      <font face="Verdana, Arial, sans-serif" size="2">
+        <b>
+          [ <a href="index.html">REGRESAR</a> ]
+        </b>
+      </font>
+    </td>
+  </tr>
+
+</table>
+
+</body>
+</html>
